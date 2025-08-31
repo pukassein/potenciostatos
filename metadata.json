@@ -1,0 +1,5 @@
+{
+  "name": "Agendador de Potenciostatos",
+  "description": "Uma aplicação para agendamento de equipamentos de laboratório com uma visualização de calendário. Permite selecionar um equipamento, visualizar os agendamentos por mês e gerenciar reservas (adicionar, editar, remover).",
+  "requestFramePermissions": []
+}
