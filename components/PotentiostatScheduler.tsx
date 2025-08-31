@@ -62,7 +62,7 @@ export const PotentiostatScheduler: React.FC<CalendarViewProps> = ({ potentiosta
             .sort((a,b) => a.start.getTime() - b.start.getTime());
 
         days.push(
-            <div key={day} className="relative border-r border-b border-gray-200 p-2 min-h-[120px] flex flex-col group transition-colors duration-200 hover:bg-slate-50">
+            <div key={day} className="relative border-r border-b border-gray-200 p-2 min-h-[90px] flex flex-col group transition-colors duration-200 hover:bg-slate-50">
                 <div className={`flex justify-between items-center text-sm mb-2`}>
                     <span className={`font-semibold ${isToday ? 'bg-indigo-600 text-white rounded-full flex items-center justify-center h-6 w-6' : 'text-gray-700'}`}>{day}</span>
                      {dailyEvents.length > 0 && (
