@@ -12,9 +12,9 @@ const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 
 const potentiostats: Potentiostat[] = [
-  { id: 'potentiostat1', name: 'Potenciostato 1', imageUrl: '/potenciostat 1.jpeg' },
-  { id: 'potentiostat2', name: 'Potenciostato 2', imageUrl: '/potenciostat 2.jpg' },
-  { id: 'potentiostat3', name: 'Potenciostato 3', imageUrl: '/potenciostat 3.jpg' },
+  { id: 'potentiostat1', name: 'Potenciostato 1', imageUrl: '/potenciostat-1.jpeg' },
+  { id: 'potentiostat2', name: 'Potenciostato 2', imageUrl: '/potenciostat-2.jpg' },
+  { id: 'potentiostat3', name: 'Potenciostato 3', imageUrl: '/potenciostat-3.jpg' },
 ];
 
 // --- Header Component ---
